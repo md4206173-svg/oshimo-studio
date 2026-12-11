@@ -5,6 +5,7 @@ Story -> Bangla/English voice (edge-tts) -> AI images (Pollinations, free)
       -> Ken Burns animation clips (ffmpeg) -> final MP4. No credits, no daily limit.
 """
 import os, re, io, sys, json, time, math, uuid, threading, subprocess, shutil, asyncio, secrets, hmac
+import requests
 from collections import OrderedDict
 from flask import Flask, request, jsonify, render_template_string, send_from_directory
 
