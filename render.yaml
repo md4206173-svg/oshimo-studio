@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: oshimo-studio
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 1 -k gthread --threads 8 --timeout 600 --bind 0.0.0.0:$PORT app:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: OSHIMO_MASTER
+        sync: false
+      - key: OSHIMO_GH_TOKEN
+        sync: false
+      - key: OSHIMO_GIST_ID
+        sync: false
