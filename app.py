@@ -181,7 +181,7 @@ STYLES = {
 
 def ff_dur(path):
     out = subprocess.run([FF, "-i", path], capture_output=True, text=True).stderr
-    m = re.search(r"Duration\d+):(\d+):(\d+\.\d+)", out)
+    m = re.search(r"Duration: (\d+):(\d+):(\d+\.\d+)", out)
     if not m:
         return 0.0
     return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
