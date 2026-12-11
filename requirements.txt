@@ -1,0 +1,7 @@
+flask>=3.0
+requests>=2.31
+edge-tts>=6.1
+gtts>=2.5
+pillow>=10.0
+imageio-ffmpeg>=0.5.1
+gunicorn>=21.2
